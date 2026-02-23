@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandiri Prime | Artisan Bakery Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --warm-cream: #FDF8F2; 
+            --soft-sand: #F5E6D3;  
+            --crust-brown: #8B5E3C; 
+            --gold-accent: #C5A059; 
+            --deep-terracotta: #633F2E; 
+        }
+        
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            background-color: var(--warm-cream); 
+            color: var(--deep-terracotta); 
+            scroll-behavior: smooth; 
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+
+        h1, h2, h3, h4, .serif { font-family: 'Playfair Display', serif; }
+        
+        .bg-warm-gradient { 
+            background: linear-gradient(135deg, #C5A059 0%, #E2C285 50%, #8B5E3C 100%); 
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(139, 94, 60, 0.15);
+            box-shadow: 0 8px 25px rgba(99, 63, 46, 0.04);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(99, 63, 46, 0.08);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(253, 248, 242, 0.98) 15%, rgba(253, 248, 242, 0.2) 100%);
+        }
+
+        input {
+            border-bottom: 2px solid var(--soft-sand) !important;
+            background: transparent;
+            outline: none;
+            color: var(--deep-terracotta);
+        }
+        input:focus {
+            border-bottom: 2px solid var(--crust-brown) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fixed w-full z-50 px-10 py-5 flex justify-between items-center bg-[#FDF8F2]/80 backdrop-blur-md border-b border-[#F5E6D3]">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-warm-gradient rounded-full flex items-center justify-center font-bold text-white text-xl shadow-md">P</div>
+            <span class="font-bold tracking-[0.2em] uppercase text-xs text-stone-700">Paket Keluarga <span class="text-[#C5A059]">Premium</span></span>
+        </div>
+        <nav class="hidden md:flex gap-10 text-[10px] uppercase tracking-widest font-bold text-stone-500">
+            <a href="#filosofi" class="hover:text-[#8B5E3C] transition">Filosofi</a>
+            <a href="#kurasi" class="hover:text-[#8B5E3C] transition">Kurasi</a>
+            <a href="#membership" class="hover:text-[#8B5E3C] transition">Membership</a>
+        </nav>
+        <a href="#pesan" class="bg-warm-gradient text-white px-6 py-2.5 text-[10px] font-extrabold tracking-widest uppercase rounded-full hover:scale-105 transition shadow-md">
+            PESAN SEKARANG
+        </a>
+    </header>
+
+    <section class="relative h-[95vh] flex items-center overflow-hidden bg-white">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=2000" class="w-full h-full object-cover object-center" alt="Artisan Bread Premium">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="container mx-auto px-10 relative z-10">
+            <div class="max-w-2xl">
+                <span class="text-[#C5A059] tracking-[0.4em] uppercase text-[11px] font-bold mb-4 block">Handcrafted Everyday</span>
+                <h1 class="text-6xl md:text-7xl font-bold text-[#633F2E] mb-6 leading-tight">
+                    Investasi Berharga <br> <span class="italic font-light text-[#8B5E3C]">Untuk Keluarga</span>
+                </h1>
+                <p class="text-stone-600 text-lg mb-10 leading-relaxed border-l-4 border-[#C5A059] pl-6">
+                    Upgrade kualitas hidup sehat dengan kurasi roti artisan organik yang dipanggang khusus setiap subuh.
+                </p>
+                <a href="#pesan" class="bg-[#633F2E] text-white px-10 py-4 font-bold text-xs tracking-[0.2em] uppercase rounded-full shadow-lg hover:bg-[#8B5E3C] transition">
+                    AMANKAN SLOT MINGGU INI <i class="fas fa-lock ml-2 text-[10px]"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="filosofi" class="py-24 bg-[#F9F3EB]">
+        <div class="container mx-auto px-10">
+            <div class="text-center mb-16">
+                <h2 class="text-[#633F2E] text-4xl font-bold serif mb-4">Seni Pembuatan Roti Sejati</h2>
+                <p class="text-[#C5A059] uppercase tracking-[0.3em] text-xs font-bold">Tradisi Memanggang Sejak Subuh</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="glass-card p-8 rounded-3xl hover-lift transition">
+                    <div class="overflow-hidden rounded-2xl mb-6">
+                        <img src="fto2.webp" class="w-full h-56 object-cover hover:scale-110 transition duration-500" alt="Heritage Sourdough">
+                    </div>
+                    <h3 class="text-[#8B5E3C] font-bold uppercase tracking-widest text-sm mb-4">Heritage Sourdough</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed italic">"Fermentasi alami 48 jam yang menghasilkan tekstur crust yang renyah namun lembut di dalam."</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-3xl hover-lift transition border-orange-200 bg-white/50">
+                    <div class="overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=500" class="w-full h-56 object-cover hover:scale-110 transition duration-500" alt="Gourmet Selection">
+                    </div>
+                    <h3 class="text-[#8B5E3C] font-bold uppercase tracking-widest text-sm mb-4">Gourmet Selection</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed italic">"Kurasi bahan organik pilihan tanpa pengawet untuk nutrisi harian keluarga tercinta."</p>
+                </div>
+
+                <div id="membership" class="bg-[#633F2E] p-10 rounded-3xl text-center flex flex-col justify-center items-center shadow-2xl relative overflow-hidden">
+                    <i class="fas fa-seedling absolute -top-5 -right-5 text-white/5 text-9xl"></i>
+                    <span class="text-[#E2C285] text-[10px] tracking-[0.5em] uppercase mb-4">Paket Keluarga</span>
+                    <h3 class="text-2xl font-bold text-white mb-2 uppercase tracking-tighter">Mandiri Premium</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-white">Rp 1.8jt</span>
+                        <span class="text-orange-200/50 text-xs italic"> /bulan</span>
+                    </div>
+                    <p class="text-orange-100/70 text-[11px] mb-8 leading-relaxed font-medium">4x Pengiriman per bulan <br> Kurasi 15+ item artisan per box</p>
+                    <a href="#pesan" class="w-full bg-[#E2C285] text-[#633F2E] py-4 font-bold text-[10px] tracking-widest uppercase rounded-full hover:bg-white transition relative z-10">MULAI KEANGGOTAAN</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kurasi" class="py-24 bg-[#FDF8F2]">
+        <div class="container mx-auto px-10">
+            <div class="text-center mb-20">
+                <h2 class="text-[#633F2E] text-4xl font-bold serif mb-4">Koleksi Signature Kami</h2>
+                <div class="w-24 h-1 bg-[#C5A059] mx-auto mb-6"></div>
+                <p class="text-stone-500 max-w-xl mx-auto italic text-sm">Setiap roti adalah karya seni, dipanggang dalam jumlah terbatas untuk menjaga kualitas rasa yang tiada tara.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4">
+                        <img src="fto1.jfif" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+                            <span class="text-[9px] font-bold tracking-tighter text-[#8B5E3C] uppercase">Best Seller</span>
+                        </div>
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Rustic Heritage Sourdough</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Fermentasi 48 Jam</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Tekstur luar yang renyah dengan bagian dalam yang kenyal dan sedikit asam alami.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4 lg:mt-12">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Berry Cream Cheese Danish</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Artisan Pastry</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Lapisan mentega premium dengan isian krim keju lembut dan kesegaran buah beri.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4">
+                        <img src="https://images.unsplash.com/photo-1597079910443-60c43fc4f729?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Truffle Mushroom Focaccia</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Savory Herbs</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Roti empuk khas Italia dengan aroma minyak truffle dan taburan jamur organik.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4 lg:mt-12">
+                        <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Dark Chocolate Babka</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Premium Cocoa</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Puntiran roti manis dengan lelehan cokelat hitam 70% di setiap lapisannya.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Multigrain Ancient Seed</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">High Fiber</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Kaya akan biji-bijian organik untuk energi yang lebih tahan lama sepanjang hari.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4 lg:mt-12">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Butter Croissant AOP</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">French Tradition</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Dibuat dengan mentega AOP Perancis yang menghasilkan aroma wangi yang khas.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4">
+                        <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Hokkaido Milk Shokupan</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Soft & Fluffy</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Roti tawar susu Jepang yang sangat lembut, cocok untuk sarapan mewah keluarga.</p>
+                </div>
+
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-3xl shadow-lg h-72 mb-4 lg:mt-12">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <h4 class="serif text-lg text-[#633F2E] font-bold">Walnut Raisin Batard</h4>
+                    <p class="text-stone-400 text-[11px] uppercase tracking-widest mb-2">Nutty & Sweet</p>
+                    <p class="text-stone-600 text-xs leading-relaxed">Perpaduan kacang walnut panggang dan kismis manis dalam balutan roti gandum.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="pesan" class="py-24 bg-gradient-to-b from-[#FDF8F2] to-[#F5E6D3]">
+        <div class="container mx-auto px-10">
+            <div class="max-w-4xl mx-auto bg-[#FDF8F2] p-10 md:p-16 rounded-[3rem] shadow-xl flex flex-col md:flex-row gap-12 items-center border border-[#F5E6D3]">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl text-[#633F2E] mb-6 serif">Pemesanan WhatsApp</h2>
+                    <p class="text-stone-600 text-sm mb-8 leading-relaxed uppercase tracking-widest font-semibold">Nikmati kehangatan roti artisan langsung di meja makan keluarga Anda.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-certificate text-[#C5A059] text-xl"></i>
+                            <span class="text-[#633F2E] text-[11px] font-bold uppercase tracking-widest">Bahan Organik Tanpa Pengawet</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-shipping-fast text-[#C5A059] text-xl"></i>
+                            <span class="text-[#633F2E] text-[11px] font-bold uppercase tracking-widest">Pengiriman Prioritas Khusus Member</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 w-full">
+                    <form class="space-y-8 bg-white/60 p-8 rounded-3xl border border-[#F5E6D3]">
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-widest text-[#8B5E3C] font-bold mb-2">Nama Lengkap</label>
+                            <input type="text" id="nama" class="w-full py-3 text-xs tracking-widest uppercase font-medium" placeholder="Contoh: Budi Santoso" required>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-widest text-[#8B5E3C] font-bold mb-2">Alamat Pengiriman</label>
+                            <input type="text" id="alamat" class="w-full py-3 text-xs tracking-widest uppercase font-medium" placeholder="Masukkan alamat lengkap..." required>
+                        </div>
+                        <button type="button" onclick="sendToWA()" class="w-full bg-[#633F2E] text-white py-5 font-bold text-[10px] tracking-[0.3em] uppercase rounded-full shadow-xl hover:bg-[#8B5E3C] transition transform active:scale-95">
+                            <i class="fab fa-whatsapp mr-2 text-lg"></i> KIRIM VIA WHATSAPP
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="relative py-24 text-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=2000" class="w-full h-full object-cover" alt="Mandiri Prime Kitchen">
+            <div class="absolute inset-0 bg-[#2d1b15]/90 backdrop-blur-[1px]"></div>
+        </div>
+        <div class="relative z-10 container mx-auto px-10">
+            <div class="w-16 h-1 bg-[#C5A059] mx-auto mb-8 shadow-lg"></div>
+            <div class="flex flex-col items-center gap-4">
+                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mb-2 border border-white/20">
+                    <i class="fas fa-bread-slice text-[#E2C285]"></i>
+                </div>
+                <h3 class="serif text-white text-2xl tracking-[0.2em] uppercase mb-2">Mandiri Prime Bakery</h3>
+                <p class="text-[#E2C285] text-[11px] md:text-[13px] tracking-[0.5em] uppercase font-bold opacity-90">
+                    © 2026 • Freshly Baked Every Morning
+                </p>
+                <div class="flex gap-8 mt-8 text-white/50 text-lg">
+                    <a href="#" class="hover:text-[#E2C285] transition-all transform hover:scale-110"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-[#E2C285] transition-all transform hover:scale-110"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-[#E2C285] transition-all transform hover:scale-110"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function sendToWA() {
+            const adminNumber = "6281234567890"; 
+            const nama = document.getElementById('nama').value;
+            const alamat = document.getElementById('alamat').value;
+
+            if(!nama || !alamat) return alert("Mohon lengkapi Nama dan Alamat pengiriman.");
+
+            const text = `Halo Mandiri Prime,%0A%0ASaya ingin memesan *Paket Keluarga Mandiri Premium (Rp 1.8jt)*.%0A%0A*Data Pemesan:*%0A- Nama: ${nama}%0A- Alamat: ${alamat}%0A%0AMohon info ketersediaan slot pengirimannya. Terima kasih!`;
+            window.open(`https://wa.me/${adminNumber}?text=${text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
